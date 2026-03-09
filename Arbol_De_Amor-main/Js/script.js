@@ -246,3 +246,10 @@ function playBackgroundMusic() {
 window.addEventListener('DOMContentLoaded', () => {
   playBackgroundMusic();
 });
+
+document.addEventListener("click", function () {
+  const audio = document.getElementById("bg-music");
+  if (audio && audio.paused) {
+    audio.play().catch(()=>{});
+  }
+});
